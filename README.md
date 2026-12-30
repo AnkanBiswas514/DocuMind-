@@ -1,4 +1,5 @@
-# DocuMind — AI Study Companion
+# DocuMind — Simplifying stuff in just a few clicks -ft Ollama
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white" alt="Python">
