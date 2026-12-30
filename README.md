@@ -1,6 +1,32 @@
 # DocuMind — AI Study Companion
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/FastAPI-0.110-009688?logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PDF.js-4.x-red?logo=adobeacrobatreader&logoColor=white" alt="PDF.js">
+  <img src="https://img.shields.io/badge/ChromaDB-Vector%20DB-6B4FCF?logo=chromium&logoColor=white" alt="ChromaDB">
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+</p>
+
+<p align="center">
+  <strong>An AI tutor that works with your PDFs.</strong><br>
+  Upload textbooks, lecture notes, and academic papers. Select any passage to get explanations grounded in your own documents with page references.
+</p>
+
+---
+
+## 🚀 Share With Friends — One Command
+
+```bash
+git clone https://github.com/AnkanBiswas514/DocuMind- DocuMind && cd DocuMind && python launch.py
+```
+
+**That's it.** The launcher handles everything: installs Node.js, Ollama, pulls the AI model, sets up Python venv, installs dependencies, starts all services, and opens the browser. First run ~2-3 min, subsequent runs ~10 sec.
+
+---
+
+## ✨ Features
   <img src="https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white" alt="React">
   <img src="https://img.shields.io/badge/FastAPI-0.110-009688?logo=fastapi&logoColor=white" alt="FastAPI">
